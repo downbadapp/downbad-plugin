@@ -1,7 +1,7 @@
 {
   "name": "downbad",
   "displayName": "DownBad",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Connect your agent to DownBad uptime monitoring: read monitors and incidents, diagnose an incident from its evidence, recheck after a fix, wrap a deploy in maintenance, and import monitors from another service.",
   "author": {
     "name": "DownBad",

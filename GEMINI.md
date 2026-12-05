@@ -1,13 +1,13 @@
 # DownBad
 
 This extension connects you to DownBad, an uptime monitoring service, through
-two MCP servers:
+one MCP server, `downbad` (`https://mcp.downbad.app/mcp`). It has every
+DownBad tool, for the user's DownBad account, and asks the user to sign in to
+DownBad the first time (`/mcp auth downbad`).
 
-- `downbad` (`https://mcp.downbad.app/mcp`): every DownBad tool, for the
-  user's DownBad account. It asks the user to sign in to DownBad the first
-  time (`/mcp auth downbad`).
-- `downbad-free` (`https://mcp.downbad.app/mcp/free`): `run_health_check` and
-  `get_downbad_status`, with no account.
+DownBad also serves `run_health_check` and `get_downbad_status` with no
+account at `https://mcp.downbad.app/tools`. That address isn't part of this
+extension; the user adds it by hand if they want it.
 
 The skills in this extension (`diagnose-incident`, `fix-and-recheck`,
 `deploy-maintenance`, `import-monitors`) give the steps for the common jobs.

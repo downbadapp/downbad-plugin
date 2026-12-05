@@ -18,8 +18,8 @@ folder carries a manifest for each.
 | `.claude-plugin/plugin.json`      | Claude Code plugin manifest                                 |
 | `.claude-plugin/marketplace.json` | Claude Code marketplace, so this repository installs as one |
 | `.grok-plugin/plugin.json`        | Grok Build plugin manifest                                  |
-| `.mcp.json`                       | The DownBad MCP servers, for Claude Code and Grok Build     |
-| `gemini-extension.json`           | Gemini CLI extension manifest, with the same MCP servers    |
+| `.mcp.json`                       | The DownBad MCP server, for Claude Code and Grok Build      |
+| `gemini-extension.json`           | Gemini CLI extension manifest, with the same MCP server     |
 | `GEMINI.md`                       | Context Gemini CLI loads with the extension                 |
 | `skills/`                         | The skills, one folder each with a `SKILL.md`               |
 | `server.json`                     | DownBad's entry for the official MCP Registry               |
@@ -42,17 +42,16 @@ folder carries a manifest for each.
 
 ## What it connects to
 
-The plugin runs no code on your machine. It declares two remote MCP servers
-and calls nothing else:
-
-| Server         | Address                            | Needs                                 |
-| -------------- | ---------------------------------- | ------------------------------------- |
-| `downbad`      | `https://mcp.downbad.app/mcp`      | Signing in to DownBad                 |
-| `downbad-free` | `https://mcp.downbad.app/mcp/free` | Nothing: health check and status only |
+The plugin runs no code on your machine. It declares one remote MCP server,
+`downbad` at `https://mcp.downbad.app/mcp`, and calls nothing else.
 
 The first time your agent uses `downbad`, it opens DownBad in your browser so
 you can sign in and choose whether the agent may only read, or also make
 changes. Your agent never sees your password.
+
+DownBad also has a no-account address, `https://mcp.downbad.app/tools`, for
+trying the health check and DownBad's status without an account. It isn't
+part of the plugin; the setup guides show how to add it by hand.
 
 The `import-monitors` skill also calls DownBad's public API at
 `https://downbad.app/api/public/v1` with a DownBad API key that you give your
