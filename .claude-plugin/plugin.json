@@ -11,7 +11,7 @@
   "repository": "https://github.com/downbadapp/downbad-plugin",
   "license": "MIT",
   "keywords": ["downbad", "downbad uptime", "downbad incident"],
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://downbad.app/docs/assistants/claude-code/",
   "supportUrl": "https://downbad.app/contact",
   "privacyPolicyUrl": "https://downbad.app/privacy",

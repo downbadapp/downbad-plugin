@@ -3,7 +3,7 @@
   "name": "app.downbad/mcp",
   "title": "DownBad",
   "description": "Uptime monitoring: read monitors and incidents, diagnose a failure, recheck after a fix.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "websiteUrl": "https://downbad.app/docs/how-to/mcp-server/",
   "repository": {
     "url": "https://github.com/downbadapp/downbad-plugin",

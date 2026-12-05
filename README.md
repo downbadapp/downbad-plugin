@@ -23,7 +23,6 @@ folder carries a manifest for each.
 | `GEMINI.md`                       | Context Gemini CLI loads with the extension                 |
 | `skills/`                         | The skills, one folder each with a `SKILL.md`               |
 | `server.json`                     | DownBad's entry for the official MCP Registry               |
-| `assets/logo.png`                 | DownBad's icon                                              |
 
 ### Skills
 
@@ -66,7 +65,7 @@ claude plugin marketplace add downbadapp/downbad-plugin
 claude plugin install downbad@downbad
 ```
 
-Then start Claude Code, type `/mcp`, choose **downbad** and sign in.
+Then start Claude Code, type `/mcp`, choose **plugin:downbad:downbad** and sign in.
 
 ### Gemini CLI
 
