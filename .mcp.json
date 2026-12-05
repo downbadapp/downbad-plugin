@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "downbad": {
+      "type": "http",
+      "url": "https://mcp.downbad.app/mcp"
+    },
+    "downbad-free": {
+      "type": "http",
+      "url": "https://mcp.downbad.app/mcp/free"
+    }
+  }
+}

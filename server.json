@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.downbad/mcp",
+  "title": "DownBad",
+  "description": "Uptime monitoring: read monitors and incidents, diagnose a failure, recheck after a fix.",
+  "version": "1.0.0",
+  "websiteUrl": "https://downbad.app/docs/how-to/mcp-server/",
+  "repository": {
+    "url": "https://github.com/downbadapp/downbad-plugin",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://downbad.app/icons/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.downbad.app/mcp"
+    }
+  ]
+}

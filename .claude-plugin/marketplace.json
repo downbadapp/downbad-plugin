@@ -1,0 +1,17 @@
+{
+  "name": "downbad",
+  "description": "DownBad's plugin for agents: the DownBad MCP server and incident-diagnosis skills.",
+  "owner": {
+    "name": "DownBad",
+    "url": "https://downbad.app"
+  },
+  "plugins": [
+    {
+      "name": "downbad",
+      "source": "./",
+      "description": "The DownBad MCP server and skills to diagnose an incident, recheck after a fix, wrap a deploy in maintenance and import monitors.",
+      "category": "monitoring",
+      "homepage": "https://downbad.app/docs/assistants/claude-code/"
+    }
+  ]
+}

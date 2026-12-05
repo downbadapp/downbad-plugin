@@ -1,0 +1,14 @@
+{
+  "name": "downbad",
+  "version": "1.0.0",
+  "description": "DownBad uptime monitoring for Gemini CLI: read monitors and incidents, diagnose an incident, recheck after a fix, and wrap a deploy in maintenance.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "downbad": {
+      "httpUrl": "https://mcp.downbad.app/mcp"
+    },
+    "downbad-free": {
+      "httpUrl": "https://mcp.downbad.app/mcp/free"
+    }
+  }
+}
