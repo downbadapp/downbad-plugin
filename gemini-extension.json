@@ -1,6 +1,6 @@
 {
   "name": "downbad",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "DownBad uptime monitoring for Gemini CLI: read monitors and incidents, diagnose an incident, recheck after a fix, and wrap a deploy in maintenance.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
